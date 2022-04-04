@@ -38,3 +38,4 @@
 * 解释型
 * 程序运行机制
 ![图片](https://user-images.githubusercontent.com/30222121/161530176-782eb859-7309-4782-af97-55cdcd79618a.png)
+# IDEA安装
