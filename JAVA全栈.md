@@ -20,8 +20,8 @@
 >      2.Hello.java
 >      3.【注意点】系统可能没有显示文件后缀名，我们需要手动打开
 1. 编写代码
-* public class Hello{
-*   public static void main(String[] args){
-*     System.out.print("Hello,World!");
-*   }
-* }
+>  public class Hello{
+>    public static void main(String[] args){
+>      System.out.print("Hello,World!");
+>    }
+>  }
