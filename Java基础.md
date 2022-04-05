@@ -26,7 +26,7 @@
 > 要求变量的使用要严格符合规定，所有变量都必须先定义后才能使用
 * **弱类型语言**
 > 要求变量的使用符合规定，所有变量都必须先定义后才能使用
-* **Java的数据类型分为两大类
+* **Java的数据类型分为两大类**
 > 基本类型（primitive type）
 ![图片](https://user-images.githubusercontent.com/30222121/161669480-939adad0-17a7-40cd-984a-c17b1b2f2ef4.png)
 > 引用类型（reference type）
@@ -120,8 +120,8 @@
 > byte,short,  char->int->long->float->double   (小数优先级高于整数)
 * 运算中，不同类型的数据先转化为同一类型，然后再进行计算。
 
-*强制类型转换
-*自动类型转换
+* 强制类型转换
+* 自动类型转换
 `public class demo03 {
     public static void main(String[] args) {
         int i = 128;
