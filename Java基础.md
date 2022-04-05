@@ -398,8 +398,7 @@ public class demo07 {
         a+=b;//a = a+b
         a-=b;//a = a-b
         System.out.println(a);
-`
-`
+
         /*
         字符串连接符： + 
         +前只要出现String类型，则+后全部变成字符串连字符进行连接输出;
@@ -414,3 +413,27 @@ public class demo07 {
 `
 # 包机制
 ![图片](https://user-images.githubusercontent.com/30222121/161784303-eb7afd38-2f17-4a66-85b2-063e14850554.png)
+# JavaDoc
+* 加在类里就是类的注释，加在方法里就是方法的注释
+![图片](https://user-images.githubusercontent.com/30222121/161786732-0b9d99c7-7725-447c-a9da-b3baa33b5f23.png)
+`package operator;
+
+/**
+ * @author luoxiaohui
+ * @version 1.0
+ * @since 1.8
+ */
+public class Doc {
+    String name;
+
+    /**
+     *
+     * @param name
+     * @return
+     * @throws Exception
+     */
+    public String test(String name) throws Exception{
+        return name;
+    }
+}`
+
