@@ -398,7 +398,8 @@ public class demo07 {
         a+=b;//a = a+b
         a-=b;//a = a-b
         System.out.println(a);
-
+`
+`
         /*
         字符串连接符： + 
         +前只要出现String类型，则+后全部变成字符串连字符进行连接输出;
@@ -411,18 +412,5 @@ public class demo07 {
     }
 }
 `
-`
-package operator;
-//三元运算符
-public class demo08 {
-    public static void main(String[] args) {
-        //x ? y : Z
-        //如果x==true,则结果为y,否则结果为z
-
-        int score = 80;
-        String type = score < 60 ? "不及格" : "及格";//必须掌握
-        //if
-        System.out.println(type);
-    }
-}
-`
+# 包机制
+![图片](https://user-images.githubusercontent.com/30222121/161784303-eb7afd38-2f17-4a66-85b2-063e14850554.png)
