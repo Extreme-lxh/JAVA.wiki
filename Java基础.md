@@ -36,122 +36,122 @@
 # 什么是字节
 ![图片](https://user-images.githubusercontent.com/30222121/161705012-b1595e21-be46-4828-8f1f-d5506dd62d67.png)
 
-```public class demo2 {```
-    ```public static void main(String[] args) {```
-        ```//整数拓展：  进制 二进制0b 十进制 八进制0 十六进制0x```
-        ```int i1 = 0b10;//二进制0b```
-        ```int i2 = 10;```
-        ```int i3 = 010;//八进制0```
-        ```int i4 = 0x10;//十六进制0x  0~9 A~F 16```
+```> public class demo2 {```
+>     ```public static void main(String[] args) {```
+>         ```//整数拓展：  进制 二进制0b 十进制 八进制0 十六进制0x```
+>         ```int i1 = 0b10;//二进制0b```
+>         ```int i2 = 10;```
+>         ```int i3 = 010;//八进制0```
+>         ```int i4 = 0x10;//十六进制0x  0~9 A~F 16```
 
-        ```System.out.println(i1);```
-        ```System.out.println(i2);```
-        ```System.out.println(i3);```
-        ```System.out.println(i4);```
-        ```System.out.println("=========================");```
-        ```//==============================================```
-        ```//浮点数拓展？ 银行业务怎么表示？ 钱```
-        ```//BigDecimal  数学工具类   （银行业务使用）```
-        ```//==============================================```
-        ```//float    有限    离散  舍入误差  大约 接近但不等于```
-        ```//double```
-        ```//最好完全避免使用浮点数进行比较```
-        ```//最好完全避免使用浮点数进行比较```
-        ```//最好完全避免使用浮点数进行比较```
-        ```float f = 0.1f;//0.1```
-        ```double d = 1.0/10;//0.1```
+>         ```System.out.println(i1);```
+>         ```System.out.println(i2);```
+>         ```System.out.println(i3);```
+>         ```System.out.println(i4);```
+>         ```System.out.println("=========================");```
+>         ```//==============================================```
+>         ```//浮点数拓展？ 银行业务怎么表示？ 钱```
+>         ```//BigDecimal  数学工具类   （银行业务使用）```
+>         ```//==============================================```
+>         ```//float    有限    离散  舍入误差  大约 接近但不等于```
+>         ```//double```
+>         ```//最好完全避免使用浮点数进行比较```
+>         ```//最好完全避免使用浮点数进行比较```
+>         ```//最好完全避免使用浮点数进行比较```
+>         ```float f = 0.1f;//0.1```
+>         ```double d = 1.0/10;//0.1```
 
-        ```System.out.println(f==d);//false```
+>         ```System.out.println(f==d);//false```
 
-        ```System.out.println(f);```
-        ```System.out.println(d);```
+>         ```System.out.println(f);```
+>         ```System.out.println(d);```
 
-        ```float d1 = 232323202121f;```
-        ```float d2 = d1 + 1;```
-        ```System.out.println(d1==d2);//true```
+>         ```float d1 = 232323202121f;```
+>         ```float d2 = d1 + 1;```
+>         ```System.out.println(d1==d2);//true```
 
-        ```//=============================================```
-        ```//字符拓展？```
-        ```//=============================================```
-        ```System.out.println("=============================================");```
-        ```char c1 = 'a';```
-        ```char c2 = '中';```
-        ```System.out.println(c1);```
-        ```System.out.println((int)c1);//强制转换```
-        ```System.out.println(c2);```
-        ```System.out.println((int)c2);//强制转换```
+>         ```//=============================================```
+>         ```//字符拓展？```
+>         ```//=============================================```
+>         ```System.out.println("=============================================");```
+>         ```char c1 = 'a';```
+>         ```char c2 = '中';```
+>         ```System.out.println(c1);```
+>         ```System.out.println((int)c1);//强制转换```
+>         ```System.out.println(c2);```
+>         ```System.out.println((int)c2);//强制转换```
 
-        ```//所有的字符本质还是数字```
-        ```//编码 Unicode 表：97=a   2字节  0-65536     Excel 2^16 = 65536```
-        ```//U0000```
-        ```char c3 = '\u0061';```
-        ```System.out.println(c3);//a```
+>         ```//所有的字符本质还是数字```
+>         ```//编码 Unicode 表：97=a   2字节  0-65536     Excel 2^16 = 65536```
+>         ```//U0000```
+>         ```char c3 = '\u0061';```
+>         ```System.out.println(c3);//a```
 
-        ```//转义字符```
-        ```// \t  制表符```
-        ```// \n  换行```
-        ```// ......```
-        ```System.out.println("Hello\nWorld");```
-        ```System.out.println("Hello\tWorld");```
-        ```System.out.println("===================================");```
-```//        char[] original;```
-        ```String sa = new String("Hello World");```
-        ```String sb = new String("Hello World");```
-        ```System.out.println(sa==sb);//false```
+>         ```//转义字符```
+>         ```// \t  制表符```
+>         ```// \n  换行```
+>         ```// ......```
+>         ```System.out.println("Hello\nWorld");```
+>         ```System.out.println("Hello\tWorld");```
+>         ```System.out.println("===================================");```
+> ```//        char[] original;```
+>         ```String sa = new String("Hello World");```
+>         ```String sb = new String("Hello World");```
+>         ```System.out.println(sa==sb);//false```
 
-        ```String sc = "Hello World";```
-        ```String sd = "Hello World";```
-        ```System.out.println(sc==sd);//true```
-        ```//对象 从内存分析```
+>         ```String sc = "Hello World";```
+>         ```String sd = "Hello World";```
+>         ```System.out.println(sc==sd);//true```
+>         ```//对象 从内存分析```
 
-        ```//布尔值扩展```
-        ```boolean flag = true;```
-        ```if (flag==true){}//新手```
-        ```if (flag){}//老手```
-        ```//Less is More! 代码要精简易读```
+>         ```//布尔值扩展```
+>         ```boolean flag = true;```
+>         ```if (flag==true){}//新手```
+>         ```if (flag){}//老手```
+>         ```//Less is More! 代码要精简易读```
 
 
-    ```}```
-```}```
+>     ```}```
+> ```}```
 
 # 类型转换
 * 由于Java是强类型语言，所以要进行有些运算的时候，需要用到类型转换
-> 低--------------------------------------->高
-> byte,short,  char->int->long->float->double   (小数优先级高于整数)
+> > 低--------------------------------------->高
+> > byte,short,  char->int->long->float->double   (小数优先级高于整数)
 * 运算中，不同类型的数据先转化为同一类型，然后再进行计算。
 
 * 强制类型转换
 * 自动类型转换
-`public class demo03 {
-    public static void main(String[] args) {
-        int i = 128;
-        byte b = (byte)i;//内存溢出
-        double c = i;
+> `public class demo03 {
+>     public static void main(String[] args) {
+>         int i = 128;
+>         byte b = (byte)i;//内存溢出
+>         double c = i;
 
-        //强制转换  （类型）变量名  高->低
-        //自动转换   低->高
-        System.out.println(i);
-        System.out.println(b);
-        System.out.println(c);
+>         //强制转换  （类型）变量名  高->低
+>         //自动转换   低->高
+>         System.out.println(i);
+>         System.out.println(b);
+>         System.out.println(c);
 
-        /*
-        注意点：
-        1. 不能对布尔值进行转换（布尔值是按位的）
-        2. 不能把对象类型转换为不相干的类型
-        3. 在把高容量转换到低容量的时候，强制转换
-        4. 转换的时候可能存在内存溢出，或者精度问题！
-         */
-        System.out.println("================================================");
-        System.out.println((int)23.7);
-        System.out.println((int)-45.89f);//精度问题
+>         /*
+>         注意点：
+>         1. 不能对布尔值进行转换（布尔值是按位的）
+>         2. 不能把对象类型转换为不相干的类型
+>         3. 在把高容量转换到低容量的时候，强制转换
+>         4. 转换的时候可能存在内存溢出，或者精度问题！
+>          */
+>         System.out.println("================================================");
+>         System.out.println((int)23.7);
+>         System.out.println((int)-45.89f);//精度问题
 
-        System.out.println("================================================");
-        char d ='a';
-        int e = d+1;
-        System.out.println(e);
-        System.out.println((char)e);
+>         System.out.println("================================================");
+>         char d ='a';
+>         int e = d+1;
+>         System.out.println(e);
+>         System.out.println((char)e);
 
 
-    }
-}
+>     }
+> }
 `
