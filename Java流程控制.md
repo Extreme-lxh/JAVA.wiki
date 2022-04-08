@@ -174,23 +174,23 @@ public class SwitchDemo01 {
     }
 }
 `
-`package struct;
+`> package struct;
 
-public class SwitchDemo02 {
-    public static void main(String[] args) {
-        String name = "晓辉";
-        //JDK7的新特性，表达结果可以是字符串！！！
-        //反编译  java--class（字节码文件）---反编译（IDEA）
-        switch (name){
-            case "晓辉":
-                System.out.println("真棒");
-                break;
-            default:
-                System.out.println("弄啥嘞");
-        }
-    }
-}
-`
+> public class SwitchDemo02 {
+>     public static void main(String[] args) {
+>         String name = "晓辉";
+>         //JDK7的新特性，表达结果可以是字符串！！！
+>         //反编译  java--class（字节码文件）---反编译（IDEA）
+>         switch (name){
+>             case "晓辉":
+>                 System.out.println("真棒");
+>                 break;
+>             default:
+>                 System.out.println("弄啥嘞");
+>         }
+>     }
+> }
+> `
 # 循环结构
 # break&continue
 # 练习
