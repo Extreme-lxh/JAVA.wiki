@@ -174,23 +174,43 @@ public class SwitchDemo01 {
     }
 }
 `
-`> package struct;
+`package struct;
 
-> public class SwitchDemo02 {
->     public static void main(String[] args) {
->         String name = "晓辉";
->         //JDK7的新特性，表达结果可以是字符串！！！
->         //反编译  java--class（字节码文件）---反编译（IDEA）
->         switch (name){
->             case "晓辉":
->                 System.out.println("真棒");
->                 break;
->             default:
->                 System.out.println("弄啥嘞");
->         }
->     }
-> }
-> `
+public class SwitchDemo02 {
+     public static void main(String[] args) {
+         String name = "晓辉";
+         //JDK7的新特性，表达结果可以是字符串！！！
+         //反编译  java--class（字节码文件）---反编译（IDEA）
+         switch (name){
+             case "晓辉":
+                 System.out.println("真棒");
+                 break;
+             default:
+                 System.out.println("弄啥嘞");
+         }
+     }
+ }
+ `
 # 循环结构
+![图片](https://user-images.githubusercontent.com/30222121/162470018-6190fa70-c466-43d1-8d71-1b00d0ba249f.png)
+* while循环
+`package struct;
+
+public class WhileDemo01 {
+    public static void main(String[] args) {
+        //输出1~100
+        int i =0;
+        while (i<100){
+            i++;
+            System.out.println(i);
+        }
+    }
+}
+`
+* do...while循环
+![图片](https://user-images.githubusercontent.com/30222121/162472551-48cc680b-cdaf-4c33-a0a7-aceb9aa7c3f1.png)
+* for循环
+![图片](https://user-images.githubusercontent.com/30222121/162474845-5da6fd5f-d9d9-47b0-92c8-714e2d1acfbb.png)
+
 # break&continue
 # 练习
