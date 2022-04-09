@@ -211,6 +211,10 @@ public class WhileDemo01 {
 ![图片](https://user-images.githubusercontent.com/30222121/162472551-48cc680b-cdaf-4c33-a0a7-aceb9aa7c3f1.png)
 * for循环
 ![图片](https://user-images.githubusercontent.com/30222121/162474845-5da6fd5f-d9d9-47b0-92c8-714e2d1acfbb.png)
+* 增强for循环
+![图片](https://user-images.githubusercontent.com/30222121/162561960-a323fc68-1198-49de-9e84-ae31d53d3e61.png)
 
 # break&continue
+![图片](https://user-images.githubusercontent.com/30222121/162562499-551830d7-350a-4359-9205-d65267bf9594.png)
+
 # 练习
